@@ -1,7 +1,7 @@
 # Project A_Html (CSlisted Web Assignment)
 
 ## Overview
-**CSlisted** is a responsive web platform designed to seamlessly connect users with reliable experts for various tasks or allow skilled professionals to register and offer their services. This project was built as a class assignment based on a provided design template.
+**CSlisted** is a responsive web platform designed to seamlessly connect users with reliable experts for various tasks or allow skilled professionals to register and offer their service. This project was built as a class assignment based on a provided design template.
 
 ## Features
 * **Clean Navigation Header**: Features branding, quick links, and a prominent "Get Started" call-to-action button.
